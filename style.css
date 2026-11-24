@@ -472,14 +472,7 @@ header.site { transition: background-color 240ms ease, border-color 240ms ease; 
   * { color: #000 !important; }
 }
 
-/* ---- language switch, store button ---------------------------------------- */
+/* ---- store button -------------------------------------------------------- */
 
-header.site nav a.lang { color: var(--muted); border-color: var(--border); }
-header.site nav a.lang:hover { color: var(--text); border-color: var(--dim); }
 .btn[data-play] svg { transition: transform 200ms var(--out); }
 .btn[data-play]:hover svg { transform: translate(2px, -2px); }
-footer.site nav a.lang-foot { display: none; }
-@media (max-width: 480px) {
-  header.site nav a.lang { display: none; }
-  footer.site nav a.lang-foot { display: inline-flex; }
-}
