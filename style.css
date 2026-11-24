@@ -476,3 +476,16 @@ header.site { transition: background-color 240ms ease, border-color 240ms ease; 
 
 .btn[data-play] svg { transition: transform 200ms var(--out); }
 .btn[data-play]:hover svg { transform: translate(2px, -2px); }
+
+/* Beta sign-up steps (index.html#beta) */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; grid-template-columns: 1fr; }
+@media (min-width: 900px) { .steps { grid-template-columns: repeat(3, 1fr); } }
+.step { display: flex; flex-direction: column; gap: 12px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-card); padding: 24px 22px; transition: border-color var(--ease); }
+.step h3 { margin: 0; font-size: 18px; font-weight: 600; }
+.step p { margin: 0; color: var(--muted); line-height: 1.55; flex: 1; }
+.step .btn { width: 100%; }
+.step-num { width: 44px; height: 44px; border-radius: var(--r-small); background: var(--field); border: 1px solid var(--border); display: grid; place-items: center; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--text); transition: background-color var(--ease), color var(--ease); }
+.step.is-next { border-color: var(--accent); }
+.step.is-done .step-num { background: var(--accent); color: var(--on-accent); border-color: transparent; font-size: 0; }
+.step.is-done .step-num::after { content: ""; width: 14px; height: 8px; border: solid currentColor; border-width: 0 0 2.5px 2.5px; transform: translateY(-2px) rotate(-45deg); }
+.step-tip { margin: 20px 0 0; max-width: 640px; color: var(--muted); font-size: 14px; line-height: 1.55; }

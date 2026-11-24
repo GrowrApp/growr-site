@@ -28,7 +28,7 @@
 <!-- seo:end -->
 <link rel="preload" href="fonts/Geist-Regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="fonts/Geist-SemiBold.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="is-home">
@@ -126,9 +126,29 @@
 <div class="block-head" data-reveal>
 <p class="kicker">Join the beta</p>
 <h2 id="beta-h">Test Growr before launch.</h2>
-<p>Growr is in closed testing on Google Play. Use the Google account you use on your phone: first join the tester group, then tap "Become a tester" and install. Please stay in for 14 days. Android only for now.</p>
+<p>Growr is in closed testing on Google Play. Three quick steps with the Google account you use on your phone. Please stay in for 14 days. Android only for now.</p>
 </div>
-<div class="actions" data-reveal><a class="btn" href="https://groups.google.com/g/growr-testers" target="_blank" rel="noopener">1. Join the tester group</a><a class="btn secondary" href="https://play.google.com/apps/testing/com.growr.app" target="_blank" rel="noopener">2. Become a tester</a></div>
+<ol class="steps" data-reveal>
+<li class="step" data-step="1">
+<span class="step-num" aria-hidden="true">1</span>
+<h3>Join the tester group</h3>
+<p>Tap "Join group" on the page that opens. Afterwards Google may say "You don't have access to this content". That's normal: you're in. Come back here for step 2.</p>
+<a class="btn" data-step-link="1" href="https://groups.google.com/g/growr-testers" target="_blank" rel="noopener">Join the group</a>
+</li>
+<li class="step" data-step="2">
+<span class="step-num" aria-hidden="true">2</span>
+<h3>Become a tester</h3>
+<p>Tap "Become a tester" on Google Play. It only works after step 1, and can take a few minutes to recognise you.</p>
+<a class="btn secondary" data-step-link="2" href="https://play.google.com/apps/testing/com.growr.app" target="_blank" rel="noopener">Become a tester</a>
+</li>
+<li class="step" data-step="3">
+<span class="step-num" aria-hidden="true">3</span>
+<h3>Install Growr</h3>
+<p>Install from the Play Store. Updates arrive like any other app.</p>
+<a class="btn secondary" data-step-link="3" href="https://play.google.com/store/apps/details?id=com.growr.app" target="_blank" rel="noopener">Open Play Store</a>
+</li>
+</ol>
+<p class="step-tip" data-reveal>Signed in to more than one Google account? Google may open the wrong one. Open these links in a private window signed in to just the account you use on your phone.</p>
 </section>
 
 <section class="block manifesto" aria-label="What Growr leaves out">
@@ -156,6 +176,6 @@
 <nav aria-label="Footer"><a href="features.html">Features</a><a href="pro.html">Pro</a><a href="import.html">Import</a><a href="whats-new.html">What's new</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="delete-account.html">Delete account</a></nav>
 </div></footer>
 <script src="logo-motion.js" defer></script>
-<script src="home.js" defer></script>
+<script src="home.js?v=6" defer></script>
 </body>
 </html>

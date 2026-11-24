@@ -171,3 +171,36 @@
   setDone(0);
   setTimeout(run, 900);
 })();
+
+// ---- beta steps: remember which steps the visitor has opened ---------------
+(function () {
+  var steps = document.querySelectorAll('#beta .step');
+  if (!steps.length) return;
+  var KEY = 'growr-beta-steps';
+  function load() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } }
+  function save(done) { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} }
+  function render() {
+    var done = load(), next = null;
+    steps.forEach(function (li) {
+      var n = li.getAttribute('data-step'), isDone = done.indexOf(n) !== -1;
+      li.classList.toggle('is-done', isDone);
+      if (!isDone && next === null) next = li;
+    });
+    steps.forEach(function (li) {
+      var isNext = li === next, btn = li.querySelector('.btn');
+      li.classList.toggle('is-next', isNext);
+      if (btn) btn.classList.toggle('secondary', !isNext);
+    });
+  }
+  document.querySelectorAll('#beta [data-step-link]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var done = load(), n = a.getAttribute('data-step-link');
+      if (done.indexOf(n) === -1) done.push(n);
+      save(done);
+      setTimeout(render, 300);
+    });
+  });
+  window.addEventListener('pageshow', render);
+  window.addEventListener('focus', render);
+  render();
+})();
