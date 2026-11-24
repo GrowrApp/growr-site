@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://growrapp.github.io/Growr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://growrapp.github.io/Growr/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://growrapp.github.io/Growr/da/"/>
+  </url>
+  <url>
+    <loc>https://growrapp.github.io/Growr/features.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://growrapp.github.io/Growr/features.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://growrapp.github.io/Growr/da/features.html"/>
+  </url>
+  <url>
+    <loc>https://growrapp.github.io/Growr/pro.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://growrapp.github.io/Growr/pro.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://growrapp.github.io/Growr/da/pro.html"/>
+  </url>
+  <url>
+    <loc>https://growrapp.github.io/Growr/import.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://growrapp.github.io/Growr/import.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://growrapp.github.io/Growr/da/import.html"/>
+  </url>
+  <url>
+    <loc>https://growrapp.github.io/Growr/whats-new.html</loc>
+  </url>
+  <url>
+    <loc>https://growrapp.github.io/Growr/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://growrapp.github.io/Growr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://growrapp.github.io/Growr/da/support.html"/>
+  </url>
+  <url>
+    <loc>https://growrapp.github.io/Growr/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://growrapp.github.io/Growr/terms.html</loc>
+  </url>
+  <url>
+    <loc>https://growrapp.github.io/Growr/delete-account.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://growrapp.github.io/Growr/delete-account.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://growrapp.github.io/Growr/da/delete-account.html"/>
+  </url>
+  <url>
+    <loc>https://growrapp.github.io/Growr/da/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://growrapp.github.io/Growr/da/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://growrapp.github.io/Growr/"/>
+  </url>
+  <url>
+    <loc>https://growrapp.github.io/Growr/da/features.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://growrapp.github.io/Growr/da/features.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://growrapp.github.io/Growr/features.html"/>
+  </url>
+  <url>
+    <loc>https://growrapp.github.io/Growr/da/pro.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://growrapp.github.io/Growr/da/pro.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://growrapp.github.io/Growr/pro.html"/>
+  </url>
+  <url>
+    <loc>https://growrapp.github.io/Growr/da/import.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://growrapp.github.io/Growr/da/import.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://growrapp.github.io/Growr/import.html"/>
+  </url>
+  <url>
+    <loc>https://growrapp.github.io/Growr/da/support.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://growrapp.github.io/Growr/da/support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://growrapp.github.io/Growr/support.html"/>
+  </url>
+  <url>
+    <loc>https://growrapp.github.io/Growr/da/delete-account.html</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://growrapp.github.io/Growr/da/delete-account.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://growrapp.github.io/Growr/delete-account.html"/>
+  </url>
+</urlset>
