@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://growrapp.github.io/Growr/sitemap.xml
+Sitemap: https://getgrowr.app/sitemap.xml
