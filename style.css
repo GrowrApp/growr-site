@@ -336,16 +336,20 @@ header.site { transition: background-color 240ms ease, border-color 240ms ease; 
 @keyframes pop { 0% { transform: scale(.7); } 100% { transform: scale(1); } }
 @keyframes tick { to { stroke-dashoffset: 0; } }
 
-/* Inline rest timer: sits right under the set that was just checked, the warm fill drains as time runs out. */
-.ph-rest { position: relative; overflow: hidden; height: 0; margin: 0 3px; border-radius: 12px; background: var(--field); border: 1px solid transparent; opacity: 0; transition: height 320ms var(--out), margin 320ms var(--out), opacity 220ms ease; }
-.ph-rest.on { height: 42px; margin: 3px 3px; opacity: 1; border-color: var(--track); }
-.ph-rest-fill { position: absolute; inset: 0; background: rgba(255, 138, 76, 0.16); transform-origin: left; }
-.ph-rest-in { position: relative; display: flex; align-items: center; gap: 10px; height: 40px; padding: 0 12px; font-weight: 600; }
-.ph-rest-in svg { width: 15px; height: 15px; flex: none; }
-.ph-rest-in b { font-size: 19px; font-weight: 600; letter-spacing: -0.02em; margin-left: -2px; }
-.ph-rest-in small { font-size: 11px; font-weight: 400; color: var(--muted); }
+/* Inline rest timer, scaled from the app's RestPanel (lib/features/timer/rest_timer_bar.dart):
+   surfaceHigh fill, track border, radius 14, 52 min height, timer icon 18, countdown 22 semibold,
+   "rest" caption 12, -15 / +15 / Skip as 14 semibold labels (Skip in the accent), and an accent
+   fill at 15% that shrinks as the rest runs out. Margin 2 / 2 / 2 / 4 under the checked set. */
+.ph-rest { position: relative; overflow: hidden; height: 0; margin: 0 2px; border-radius: 11px; background: var(--field); border: 1px solid transparent; opacity: 0; transition: height 320ms var(--out), margin 320ms var(--out), opacity 220ms ease; }
+.ph-rest.on { height: 42px; margin: 2px 2px 3px; opacity: 1; border-color: var(--track); }
+.ph-rest-fill { position: absolute; inset: 0; background: rgba(255, 138, 76, 0.15); transform-origin: left; }
+.ph-rest-in { position: relative; display: flex; align-items: center; height: 40px; padding: 0 5px 0 10px; }
+.ph-rest-in svg { width: 15px; height: 15px; flex: none; stroke-width: 2; }
+.ph-rest-in b { font-size: 17.5px; font-weight: 600; letter-spacing: -0.02em; margin-left: 6px; }
+.ph-rest-in small { font-size: 10px; color: var(--muted); margin-left: 6px; }
 .ph-rest-in .sp { flex: 1; }
-.ph-rest-in .ph-skip { color: var(--accent); }
+.ph-rest-in .bt { min-width: 36px; padding: 0 3px; text-align: center; font-size: 11.5px; font-weight: 600; }
+.ph-rest-in .ph-skip { padding: 0 9px; color: var(--accent); }
 
 .ph-toast {
   position: absolute; left: 12px; right: 12px; top: 12px; z-index: 2; display: flex; align-items: center; gap: 12px;

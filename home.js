@@ -113,7 +113,10 @@
     doneEl.textContent = n;
     bar.style.transform = 'scaleX(' + (n / TOTAL) + ')';
     // Like the app, the rest timer sits right under the set just checked.
-    if (n > 0) sets[n - 1].after(rest);
+    if (n > 0) {
+      sets[n - 1].after(rest);
+      REST = +sets[n - 1].closest('.ph-ex-block').getAttribute('data-rest') || 150;
+    }
   }
   function mmss(s) { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
 
