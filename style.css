@@ -50,6 +50,7 @@ a { color: inherit; text-decoration: none; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
 .skip { position: absolute; left: -999px; top: 8px; background: var(--accent); color: var(--on-accent); padding: 10px 16px; border-radius: var(--r-small); font-weight: 600; z-index: 20; }
 .skip:focus { left: 8px; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 /* ---- header / footer ------------------------------------------------------ */
 
@@ -90,7 +91,7 @@ p { margin: 12px 0 0; }
 strong { color: var(--text); font-weight: 600; }
 ul, ol { padding-left: 20px; margin: 10px 0 0; }
 li { margin: 6px 0; }
-li::marker { color: var(--dim); }
+li::marker { color: var(--muted); }
 code { color: var(--text); background: var(--field); border: 1px solid var(--border); padding: 1px 6px; border-radius: 6px; font-size: 0.86em; font-family: inherit; }
 .label, .group-label {
   font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);
@@ -197,7 +198,7 @@ input[type="email"], input[type="text"], textarea {
   transition: border-color var(--ease);
 }
 textarea { resize: vertical; }
-::placeholder { color: var(--dim); }
+::placeholder { color: var(--muted); }
 input:focus, textarea:focus { border-color: var(--accent); outline: none; }
 input[aria-invalid="true"], textarea[aria-invalid="true"] { border-color: var(--danger); }
 /* Formspree's script injects its own light banner styles; the `body` prefix
@@ -436,7 +437,7 @@ header.site { transition: background-color 240ms ease, border-color 240ms ease; 
 /* What we leave out: words get struck through as they scroll in. */
 .manifesto { text-align: center; }
 .strike { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 0.75em; font-size: clamp(32px, 6.5vw, 64px); }
-.strike li { margin: 0; font-size: clamp(32px, 6.5vw, 64px); font-weight: 600; letter-spacing: -0.04em; line-height: 1.15; color: var(--dim); }
+.strike li { margin: 0; font-size: clamp(32px, 6.5vw, 64px); font-weight: 600; letter-spacing: -0.04em; line-height: 1.15; color: var(--muted); }
 .strike span { position: relative; display: inline-block; }
 .strike span::after {
   content: ""; position: absolute; left: -0.08em; right: -0.08em; top: 54%; height: .07em; border-radius: 99px; background: var(--muted);

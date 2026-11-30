@@ -28,13 +28,13 @@
 <!-- seo:end -->
 <link rel="preload" href="fonts/Geist-Regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="fonts/Geist-SemiBold.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="is-home">
 <a class="skip" href="#content">Skip to content</a>
 <header class="site"><div class="bar">
-<a class="brand" href="index.html" aria-label="Growr home"><svg viewBox="0 0 512 512" aria-hidden="true" data-logo-motion="intro"><rect width="512" height="512" rx="116" fill="#111111"/><path d="M333.1 164.1 A 120 120 0 1 0 374.2 276.8" fill="none" stroke="#F5F5F5" stroke-width="34" stroke-linecap="round"/><circle cx="368.8" cy="215" r="26" fill="#FF8A4C"/></svg>Growr</a>
+<a class="brand" href="/" aria-label="Growr home"><svg viewBox="0 0 512 512" aria-hidden="true" data-logo-motion="intro"><rect width="512" height="512" rx="116" fill="#111111"/><path d="M333.1 164.1 A 120 120 0 1 0 374.2 276.8" fill="none" stroke="#F5F5F5" stroke-width="34" stroke-linecap="round"/><circle cx="368.8" cy="215" r="26" fill="#FF8A4C"/></svg>Growr</a>
 <nav aria-label="Main"><a href="features.html">Features</a><a href="pro.html">Pro</a><a href="support.html">Support</a></nav>
 </div></header>
 <main id="content">
@@ -91,7 +91,7 @@
 <p class="sub">Charts and raw history of what you logged. Nothing estimated, nothing invented.</p>
 </div>
 <div class="showcase">
-<div class="card tilt" data-reveal aria-label="Example: this week">
+<div class="card tilt" data-reveal role="group" aria-label="Example: this week">
 <div class="card-head"><span class="card-title">This week</span><span class="meta">26 Oct &ndash; 1 Nov</span></div>
 <div class="week" aria-hidden="true"><span>M</span><span class="is-today">T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span><i class="dot done"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><i class="dot today"></i><i class="dot"></i><i class="dot plan"></i><i class="dot plan"></i><i class="dot"></i><i class="dot"></i><span>26</span><span class="is-today">27</span><span>28</span><span>29</span><span>30</span><span>31</span><span>1</span></div>
 <div class="stats">
@@ -100,7 +100,7 @@
 <div><div class="num"><span data-count="9000">9,000</span><small> kg</small></div><div class="meta">Volume</div></div>
 </div>
 </div>
-<div class="card tilt chart-card" data-reveal style="--d:.1s" aria-label="Example: progress chart">
+<div class="card tilt chart-card" data-reveal style="--d:.1s" role="group" aria-label="Example: progress chart">
 <div class="card-head"><span class="label">Bench press &middot; top weight</span><span class="meta">12 sessions</span></div>
 <div class="big"><span data-count="92.5" data-decimals="1">92.5</span><small> kg</small><span class="delta">+12.5 kg</span></div>
 <svg class="chart" viewBox="0 0 600 170" role="img" aria-label="Example chart: bench press top weight rising over twelve sessions"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8A4C" stop-opacity=".24"/><stop offset="1" stop-color="#FF8A4C" stop-opacity="0"/></linearGradient></defs><g class="gridl"><line x1="0" x2="600" y1="12" y2="12"/><line x1="0" x2="600" y1="64" y2="64"/><line x1="0" x2="600" y1="116" y2="116"/><line x1="0" x2="600" y1="168" y2="168"/></g><path class="area" d="M18.0,130 L69.3,118 L120.5,122 L171.8,98 L223.1,104 L274.4,84 L325.6,88 L376.9,64 L428.2,70 L479.5,44 L530.7,36 L582.0,18 L582.0,170 L18.0,170 Z" fill="url(#g)"/><polyline class="line" pathLength="1" points="18.0,130 69.3,118 120.5,122 171.8,98 223.1,104 274.4,84 325.6,88 376.9,64 428.2,70 479.5,44 530.7,36 582.0,18" fill="none" stroke="#FF8A4C" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/><g class="pts" fill="#FF8A4C"><circle cx="18.0" cy="130" r="3.5" style="--i:0"/><circle cx="69.3" cy="118" r="3.5" style="--i:1"/><circle cx="120.5" cy="122" r="3.5" style="--i:2"/><circle cx="171.8" cy="98" r="3.5" style="--i:3"/><circle cx="223.1" cy="104" r="3.5" style="--i:4"/><circle cx="274.4" cy="84" r="3.5" style="--i:5"/><circle cx="325.6" cy="88" r="3.5" style="--i:6"/><circle cx="376.9" cy="64" r="3.5" style="--i:7"/><circle cx="428.2" cy="70" r="3.5" style="--i:8"/><circle cx="479.5" cy="44" r="3.5" style="--i:9"/><circle cx="530.7" cy="36" r="3.5" style="--i:10"/><circle cx="582.0" cy="18" r="3.5" style="--i:11"/></g><circle class="pr-ring" cx="582.0" cy="18" r="7" fill="#FF8A4C" fill-opacity=".25"/></svg>
@@ -133,19 +133,19 @@
 <span class="step-num" aria-hidden="true">1</span>
 <h3>Join the tester group</h3>
 <p>Tap "Join group" on the page that opens. Afterwards Google may say "You don't have access to this content". That's normal: you're in. Come back here for step 2.</p>
-<a class="btn" data-step-link="1" href="https://groups.google.com/g/growr-testers" target="_blank" rel="noopener">Join the group</a>
+<a class="btn" data-step-link="1" href="https://groups.google.com/g/growr-testers" target="_blank" rel="noopener">Join the group<span class="sr-only"> (opens in a new tab)</span></a>
 </li>
 <li class="step" data-step="2">
 <span class="step-num" aria-hidden="true">2</span>
 <h3>Become a tester</h3>
 <p>Tap "Become a tester" on Google Play. It only works after step 1, and can take a few minutes to recognise you.</p>
-<a class="btn secondary" data-step-link="2" href="https://play.google.com/apps/testing/com.growr.app" target="_blank" rel="noopener">Become a tester</a>
+<a class="btn secondary" data-step-link="2" href="https://play.google.com/apps/testing/com.growr.app" target="_blank" rel="noopener">Become a tester<span class="sr-only"> (opens in a new tab)</span></a>
 </li>
 <li class="step" data-step="3">
 <span class="step-num" aria-hidden="true">3</span>
 <h3>Install Growr</h3>
 <p>Install from the Play Store. Updates arrive like any other app.</p>
-<a class="btn secondary" data-step-link="3" href="https://play.google.com/store/apps/details?id=com.growr.app" target="_blank" rel="noopener">Open Play Store</a>
+<a class="btn secondary" data-step-link="3" href="https://play.google.com/store/apps/details?id=com.growr.app" target="_blank" rel="noopener">Open Play Store<span class="sr-only"> (opens in a new tab)</span></a>
 </li>
 </ol>
 <p class="step-tip" data-reveal>Signed in to more than one Google account? Google may open the wrong one. Open these links in a private window signed in to just the account you use on your phone.</p>
