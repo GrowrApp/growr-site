@@ -95,26 +95,35 @@
   var phone = document.querySelector('.phone');
   if (!phone) return;
   var sets = phone.querySelectorAll('.ph-row.set');
+  var blocks = phone.querySelectorAll('.ph-ex-block');
   var bar = document.getElementById('ph-bar');
   var doneEl = document.getElementById('ph-done');
   var rest = document.getElementById('ph-rest');
-  var restLine = document.getElementById('ph-rest-line');
+  var restFill = document.getElementById('ph-rest-line');
   var restTime = document.getElementById('ph-rest-time');
   var toast = document.getElementById('ph-toast');
   var elapsed = document.getElementById('ph-elapsed');
-  var TOTAL = 9, BASE = 0, REST = 150;
+  var TOTAL = sets.length, REST = 150;
 
   function setDone(n) {
     sets.forEach(function (row, i) { row.classList.toggle('done', i < n); });
-    doneEl.textContent = BASE + n;
-    bar.style.transform = 'scaleX(' + ((BASE + n) / TOTAL) + ')';
+    blocks.forEach(function (b) {
+      b.querySelector('.ph-cnt').textContent = b.querySelectorAll('.ph-row.set.done').length;
+    });
+    doneEl.textContent = n;
+    bar.style.transform = 'scaleX(' + (n / TOTAL) + ')';
+    // Like the app, the rest timer sits right under the set just checked.
+    if (n > 0) {
+      sets[n - 1].after(rest);
+      REST = +sets[n - 1].closest('.ph-ex-block').getAttribute('data-rest') || 150;
+    }
   }
   function mmss(s) { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
 
   if (reduce) {
     setDone(3);
     rest.classList.add('on');
-    restLine.style.transform = 'scaleX(.6)';
+    restFill.style.transform = 'scaleX(.6)';
     restTime.textContent = '1:30';
     return;
   }
@@ -135,7 +144,7 @@
     cancelAnimationFrame(restRaf);
     (function tick(now) {
       var left = Math.max(0, restEnd - now), p = left / ms;
-      restLine.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+      restFill.style.transform = 'scaleX(' + p.toFixed(4) + ')';
       restTime.textContent = mmss(REST * p);
       if (left > 0) restRaf = requestAnimationFrame(tick);
     })(t0);
@@ -147,16 +156,17 @@
   }
 
   var timeline = [
-    function () { setDone(0); rest.classList.remove('on'); toast.classList.remove('on'); },
+    function () { rest.classList.remove('on'); toast.classList.remove('on'); setDone(0); },
     function () { setDone(1); startRest(1900); },
     function () { setDone(2); startRest(1900); },
     function () { setDone(3); startRest(2600); toast.classList.add('on'); },
     function () { toast.classList.remove('on'); },
     function () { setDone(4); startRest(1900); },
     function () { setDone(5); startRest(1900); },
+    function () { setDone(6); startRest(1900); },
     function () {}
   ];
-  var waits = [900, 2000, 2000, 1500, 1300, 2000, 2600, 600];
+  var waits = [900, 2000, 2000, 1500, 1300, 2000, 2000, 2600, 600];
   var i = 0;
   function run() {
     if (visible && !document.hidden) {
