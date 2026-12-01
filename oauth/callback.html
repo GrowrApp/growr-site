@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Connecting… | Growr</title>
+  <style>
+    body { margin: 0; background: #000; color: #f2f2f3; font: 16px/1.5 system-ui, sans-serif; display: grid; place-items: center; min-height: 100vh; padding: 16px; box-sizing: border-box; }
+    a { color: #ff6a1a; }
+  </style>
+</head>
+<body>
+  <main>
+    <p id="msg">Nothing to do here.</p>
+  </main>
+  <script>
+    // Sign-in providers that only accept https redirect URIs (TikTok) send the
+    // user here. This page forwards the sign-in result to the Growr Uploader app
+    // running on the same computer. It only ever redirects to localhost and
+    // sends nothing anywhere else (no analytics on this page).
+    (function () {
+      if (!window.location.search) return;
+      var target = 'http://localhost:8787/oauth/callback' + window.location.search;
+      var msg = document.getElementById('msg');
+      msg.textContent = 'Connecting to Growr Uploader on this computer. If nothing happens, make sure the app is running and ';
+      var a = document.createElement('a');
+      a.href = target; a.textContent = 'continue';
+      msg.appendChild(a);
+      window.location.replace(target);
+    })();
+  </script>
+</body>
+</html>
