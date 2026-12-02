@@ -18,13 +18,19 @@
   <script>
     // Sign-in providers that only accept https redirect URIs (TikTok) send the
     // user here. This page forwards the sign-in result to the Growr Uploader app
-    // running on the same computer. It only ever redirects to localhost and
-    // sends nothing anywhere else (no analytics on this page).
+    // running on the same computer, or to the hosted uploader when the sign-in was
+    // started there (its state starts with "srv."). It only ever redirects to one of
+    // those two fixed addresses and sends nothing anywhere else (no analytics here).
     (function () {
       if (!window.location.search) return;
-      var target = 'http://localhost:8787/oauth/callback' + window.location.search;
+      var state = new URLSearchParams(window.location.search).get('state') || '';
+      var hosted = state.indexOf('srv.') === 0;
+      var base = hosted ? 'https://upload.getgrowr.app/oauth/callback' : 'http://localhost:8787/oauth/callback';
+      var target = base + window.location.search;
       var msg = document.getElementById('msg');
-      msg.textContent = 'Connecting to Growr Uploader on this computer. If nothing happens, make sure the app is running and ';
+      msg.textContent = hosted
+        ? 'Connecting to Growr Uploader. If nothing happens, '
+        : 'Connecting to Growr Uploader on this computer. If nothing happens, make sure the app is running and ';
       var a = document.createElement('a');
       a.href = target; a.textContent = 'continue';
       msg.appendChild(a);
