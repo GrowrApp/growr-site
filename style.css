@@ -80,6 +80,15 @@ footer.site .bar { padding-top: 24px; padding-bottom: 40px; font-size: 13px; col
 footer.site nav { display: flex; flex-wrap: wrap; gap: 0 20px; }
 footer.site nav a { display: inline-flex; align-items: center; min-height: 44px; }
 footer.site nav a:hover { color: var(--text); }
+footer.site .social { display: flex; gap: 4px; margin: 0; padding: 0; list-style: none; order: 3; flex-basis: 100%; }
+footer.site .social a {
+  display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px;
+  margin-left: -10px; margin-right: 10px; border-radius: var(--r-small); color: var(--muted);
+  transition: color var(--ease), background-color var(--ease);
+}
+footer.site .social a:hover { color: var(--text); background: var(--field); }
+footer.site .social a:focus-visible { color: var(--text); }
+footer.site .social svg { width: 20px; height: 20px; }
 
 /* ---- type ----------------------------------------------------------------- */
 
