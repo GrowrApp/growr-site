@@ -370,6 +370,13 @@
   exs = fresh();
   build();
   if (hint) hint.hidden = false;
+  // Direct demo links start with a clean workout, ready for manual logging.
+  if (location.hash === '#demo') {
+    clockBase = 0;
+    clockStart = Date.now();
+    tickClock();
+    return;
+  }
   if (reduce) {
     // No auto-play under reduced motion: show a logged set and its rest, ready to use.
     interactive = true;
