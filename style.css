@@ -112,7 +112,7 @@ code { color: var(--text); background: var(--field); border: 1px solid var(--bor
 
 .read { max-width: calc(var(--read) + 2 * var(--gutter)); margin: 0 auto; padding: 40px var(--gutter) 64px; }
 .read > h1 + .lead, .read > h1 + .meta { margin-top: 10px; }
-.read a:not(.btn):not(.row) { color: var(--accent); text-decoration: underline; text-decoration-color: rgba(255, 138, 76, 0.4); text-underline-offset: 3px; }
+.faq a, .read a:not(.btn):not(.row) { color: var(--accent); text-decoration: underline; text-decoration-color: rgba(255, 138, 76, 0.4); text-underline-offset: 3px; }
 .read a:not(.btn):not(.row):hover { text-decoration-color: var(--accent); }
 
 /* A section: caps label above a surface card, like a settings group. */
